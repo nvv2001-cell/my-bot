@@ -7,7 +7,8 @@ from aiogram.filters import CommandStart
 from flask import Flask
 from threading import Thread
 
-BOT_TOKEN = "9290506138:AAGs0e78tjRs0XydokjbJXmo99jWwd801RA"
+BOT_TOKEN = "9290506138:AAE0U2JXLJanea8qECk3ZIDUpkyHqN6GwRk"
+
 bot = Bot(token=BOT_TOKEN)
 dp = Dispatcher()
 ADMIN_FILE = "admin_id.txt"
